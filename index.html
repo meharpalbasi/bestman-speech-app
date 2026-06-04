@@ -4,47 +4,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Best Man Speech Generator AI - Support</title>
+    <meta name="description" content="Support, privacy, terms, and product details for Best Man Speech Generator AI on iOS.">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
             line-height: 1.6;
-            color: #333;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #2f2f33;
+            background:
+                radial-gradient(circle at top left, rgba(79, 70, 229, 0.18), transparent 30%),
+                linear-gradient(135deg, #f7f4ef 0%, #efe7dc 45%, #e7edf4 100%);
             min-height: 100vh;
         }
         .container {
-            max-width: 800px;
+            max-width: 960px;
             margin: 0 auto;
             padding: 40px 20px;
         }
         .card {
             background: white;
-            border-radius: 16px;
+            border-radius: 8px;
             padding: 40px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            box-shadow: 0 18px 50px rgba(44, 38, 31, 0.13);
         }
         h1 {
-            font-size: 2rem;
+            font-size: clamp(2rem, 5vw, 3.4rem);
+            line-height: 1.05;
             margin-bottom: 10px;
-            color: #1a1a2e;
+            color: #19191f;
         }
         .tagline {
-            color: #666;
+            color: #5d5a55;
             margin-bottom: 30px;
             font-size: 1.1rem;
+            max-width: 640px;
         }
         h2 {
             font-size: 1.3rem;
             margin: 30px 0 15px;
-            color: #1a1a2e;
+            color: #19191f;
         }
         p { margin-bottom: 15px; color: #444; }
-        a { color: #667eea; text-decoration: none; }
+        a { color: #4f46e5; text-decoration: none; }
         a:hover { text-decoration: underline; }
         .links {
             display: flex;
-            gap: 20px;
+            gap: 12px;
             margin: 30px 0;
             flex-wrap: wrap;
         }
@@ -62,28 +67,62 @@
         .contact-box {
             background: #f8f9fa;
             padding: 25px;
-            border-radius: 12px;
+            border-radius: 8px;
             margin-top: 30px;
         }
         .contact-box h2 { margin-top: 0; }
         .email {
             font-size: 1.1rem;
             font-weight: 600;
-            color: #667eea;
+            color: #4f46e5;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+            margin: 18px 0 8px;
+        }
+        .feature {
+            border: 1px solid #ece8e1;
+            border-radius: 8px;
+            padding: 18px;
+            background: #fffdf9;
+        }
+        .feature h3 {
+            font-size: 1rem;
+            margin-bottom: 8px;
+            color: #19191f;
+        }
+        .feature p {
+            font-size: 0.95rem;
+            margin-bottom: 0;
+            color: #5d5a55;
+        }
+        .note {
+            border-left: 4px solid #4f46e5;
+            padding: 12px 16px;
+            background: #f5f4ff;
+            margin: 22px 0;
+            color: #33304f;
         }
         .footer {
             text-align: center;
             margin-top: 30px;
-            color: rgba(255,255,255,0.8);
+            color: #67625a;
             font-size: 0.9rem;
+        }
+        @media (max-width: 720px) {
+            .container { padding: 24px 14px; }
+            .card { padding: 26px 20px; }
+            .feature-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="card">
-            <h1>🎤 Best Man Speech Generator AI</h1>
-            <p class="tagline">Craft the perfect wedding speech with AI assistance</p>
+            <h1>Best Man Speech Generator AI</h1>
+            <p class="tagline">Write a personal wedding speech, shape it to the right tone, and rehearse it with confidence before the big moment.</p>
             
             <div class="links">
                 <a href="privacy.html">Privacy Policy</a>
@@ -91,16 +130,33 @@
             </div>
             
             <h2>About the App</h2>
-            <p>Best Man Speech Generator AI helps you create memorable, heartfelt wedding speeches. Whether you're a best man, maid of honour, or giving a toast, our AI-powered app guides you through crafting the perfect words for the big day.</p>
+            <p>Best Man Speech Generator AI helps you turn real stories, names, and tone preferences into a memorable wedding speech. Whether you're the best man, maid of honour, a parent, or giving a toast, the app is built to help you avoid a generic speech and get to something that sounds like you.</p>
             
             <h2>Features</h2>
-            <p>• AI-powered speech generation<br>
-               • Multiple speech styles and tones<br>
-               • Personalisation options<br>
-               • Easy editing and refinement</p>
+            <div class="feature-grid">
+                <div class="feature">
+                    <h3>Guided Drafting</h3>
+                    <p>Answer focused prompts about the couple, your stories, the room, and the tone you want.</p>
+                </div>
+                <div class="feature">
+                    <h3>Rewrite Control</h3>
+                    <p>Adjust the result toward warmer, funnier, shorter, safer, or more sentimental wording.</p>
+                </div>
+                <div class="feature">
+                    <h3>Speech Ready</h3>
+                    <p>Use the draft as a starting point, then edit and practise until it feels natural to deliver.</p>
+                </div>
+            </div>
+
+            <p class="note">Speech details you enter are used to generate and improve your draft. Do not include highly sensitive personal information in prompts.</p>
+
+            <h2>Common Questions</h2>
+            <p><strong>Can I use the speech at the wedding?</strong><br>Yes. Speeches generated in the app are yours to edit, rehearse, and deliver for personal use.</p>
+            <p><strong>Will it sound generic?</strong><br>The app works best when you add specific names, moments, stories, and boundaries. The more personal the inputs, the more useful the draft.</p>
+            <p><strong>How do purchases work?</strong><br>Premium access is handled through Apple in-app purchases and RevenueCat. Restore purchases from inside the app if you change device.</p>
             
             <div class="contact-box">
-                <h2>Contact & Support</h2>
+                <h2>Contact &amp; Support</h2>
                 <p>Need help or have questions? We're here to assist.</p>
                 <p>Email us at: <a href="mailto:meharpalbasi45@gmail.com" class="email">meharpalbasi45@gmail.com</a></p>
                 <p>We typically respond within 24-48 hours.</p>
